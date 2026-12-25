@@ -1,0 +1,6 @@
+# 올리는 것은 프로젝트 폴더마다 index.html과 README.md뿐이다. 롬이나 롬에서 만든 파일이 섞이지 않게 나머지는 모두 무시한다.
+*
+!*/
+!.gitignore
+!README.md
+!index.html
